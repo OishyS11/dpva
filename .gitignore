@@ -1,0 +1,17 @@
+*.aux
+.DS_Store
+dxnotes/update-release-err.txt
+dxnotes/update-release-out.txt
+*.bbl
+*.blg
+*.dvi
+*.log
+*.ps
+misspelled-all.txt
+misspelled.txt
+dllacheckme-out.txt
+dxconfig
+makeme
+dllaconfig
+dxnotes/uxrelease-err.txt
+dxnotes/uxrelease-out.txt
