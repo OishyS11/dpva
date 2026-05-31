@@ -1,0 +1,15 @@
+#!/usr/bin/env bash
+
+lxurl="https://code.umd.edu/dspcad-pub/dpva-release.git"
+lxpkg="dpva"
+lxparent="dpva-release"
+
+# Set the following variable to a non-empty string to redirect standard output
+# and standard error to files in the current working directory.
+lxredirect="yes"
+
+################################################################################
+# The code beyond this point is typically used as is, without modification.
+################################################################################
+
+dsc_update_release "$lxpkg" "$lxurl" "$lxredirect" "$lxparent"

@@ -1,0 +1,22 @@
+#!/usr/bin/env bash
+
+# Set the copyright directory for files in this project.
+
+# This script needs to be sourced. It should be run as 
+# "source dxnotes/cprset" from the parent directory.
+
+lxcprdir="$UXDSPCAD/adm/templates/copyright/semi-liberal"
+lxprog="cprset"
+
+dxpushd .
+cd "$lxcprdir"
+if [ $? -ne 0 ]; then
+    echo $lxprog error: unable to cd to \"$lxcpdir\"
+    unset lxcprdir
+    unset lxprog
+    return 1
+fi
+ddsetcpr
+dxpopd
+unset lxcprdir
+unset lxprog
